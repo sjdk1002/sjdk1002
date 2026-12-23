@@ -1,35 +1,18 @@
 # 강한호
 
-**모바일 앱 개발자 · Swift/UIKit · React/TypeScript · Capacitor**
+**모바일 앱과 웹을 개발합니다.** 주로 Swift와 UIKit, React와 TypeScript를 씁니다.
 
-카찹을 공동창업하고 초기 앱 개발부터 출시 후 기능 개선과 유지보수까지 맡았습니다.
-앱 화면을 만드는 일과 함께, SDK·API·배포를 연결하고 운영 중 생기는 문제를 고치는 일을 해왔습니다.
+카찹을 공동창업하고 7년 넘게 모빌리티 서비스를 개발하고 운영해 왔습니다. 카찹에서는 동승자를 찾고 채팅으로 일정을 정하는 iOS 앱을 만들었습니다. 하이케어에서는 수소차 운전자와 충전소 직원이 각각 사용하는 앱과 관리자 웹을 맡았습니다.
 
-## 주로 해온 일
-
-- **iOS 앱 개발** — Swift와 UIKit으로 지도·검색, 계정·인증, 카풀·채팅, 결제 기능을 개발하고 유지보수했습니다.
-- **React 웹과 Capacitor 앱** — 웹과 iOS·Android 앱 전반을 만들고, 권한·푸시·화면 이동·파일 공유 같은 기기 기능을 연결했습니다.
-- **관리자 웹** — React와 TypeScript로 충전소·예약·결제 화면을 만들고, 데이터 조회와 캐시·요청 상태를 관리했습니다.
-- **서비스 연동과 운영** — H2CARE Flutter 앱 개발·유지보수와 함께 API, 차량 데이터, CCTV 영상 연동도 다뤘습니다.
-
-## 기술
-
-| 주로 쓰는 기술 | 프로젝트에서 함께 다룬 기술 |
-| --- | --- |
-| Swift, UIKit | Flutter, Dart, Riverpod |
-| React, TypeScript, Capacitor | Android Java, Spring Boot, Node.js |
+**[개발 포트폴리오](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/README.md)**　 [앱 화면 9장](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/apps/README.md)　 [Swift 예제](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/examples/swift/README.md)　 [React 예제](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/examples/react/README.md)
 
 ## 대표 작업
 
-[모바일 앱 개발 포트폴리오](https://github.com/sjdk1002/mobile-development-portfolio)에 직접 맡았던 작업을 정리했습니다.
+| 맡은 제품 | 해결한 문제 |
+| --- | --- |
+| **카찹 iOS**<br>Swift, UIKit | [같은 메시지가 두 번 보일 때](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/chat-and-notification.md) 메시지 ID를 대조해 중복을 걸렀습니다. 앱이 꺼져 있어도 알림을 누르면 해당 채팅방으로 이어지도록 했습니다. |
+| **하이케어 Biz**<br>React, Capacitor | [키보드가 예약 검색창을 가리는 원인](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/android-keyboard.md)을 찾아 중복 여백을 제거했습니다. Android 10 에뮬레이터에서 화면 높이가 **346px에서 584px**로 늘었습니다. |
+| **운영자 웹**<br>React, TypeScript | [여러 화면이 같은 목록을 요청할 때](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/react-request-state.md) 진행 중인 요청을 공유하고, 마지막 화면이 닫힐 때 취소하는 훅을 만들었습니다. |
+| **하이케어 운전자 앱**<br>Flutter, Spring Boot | [차량별 충전 알림](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/charging-reminders.md)을 개발했습니다. 운전자가 알림을 누르면 즐겨찾거나 자주 이용한 충전소 중 예약 가능한 곳을 보여줍니다. |
 
-[카찹·H2CARE 앱 화면과 사용 흐름](https://github.com/sjdk1002/mobile-development-portfolio/tree/main/apps)에서는 공개된 서비스 UI와 제가 맡은 구현을 함께 볼 수 있습니다.
-
-실제 작업에서 다룬 문제를 공개용 독립 예제로 다시 구현한 [Swift/UIKit 코드](https://github.com/sjdk1002/mobile-development-portfolio/tree/main/examples/swift)와 [React/TypeScript 코드](https://github.com/sjdk1002/mobile-development-portfolio/tree/main/examples/react)도 함께 볼 수 있습니다.
-
-- [iOS 화면 종료와 SDK 참조 정리](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/ios-lifecycle.md)
-- [채팅 중복 수신과 앱 시작 중 알림 진입](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/chat-and-notification.md)
-- [React와 iOS·Android를 연결한 파일 공유](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/capacitor-file-sharing.md)
-- [여러 화면에서 사용하는 캐시와 진행 중 요청 관리](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/react-request-state.md)
-
-작업할 때는 화면이 어떻게 바뀌는지, 어떤 데이터를 기다리는지, 오류가 나면 어디로 돌아가는지를 함께 살펴봅니다.
+**[개발 사례 7개](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/cases/README.md)**　 [공개용으로 다시 구현한 코드와 테스트](https://github.com/sjdk1002/mobile-development-portfolio/blob/main/examples/README.md)
